@@ -346,6 +346,20 @@
       WIKI.enhancements.forEach((e) => body.appendChild(h('tr', null, [e.name, '×' + fmt(e.multiplier), fmt(e.weight)].map((x) => h('td', null, x)))));
       t.appendChild(body);
       wrap.appendChild(h('div', 'tablebox', t));
+      if (WIKI.affixes && WIKI.affixes.length) {
+        wrap.appendChild(h('h2', 'sub', 'Afixos'));
+        wrap.appendChild(h('p', 'note', 'Os elites saem com um afixo que muda o seu comportamento e lhes dá mais XP e moedas.'));
+        const ag = h('div', 'wgrid');
+        WIKI.affixes.forEach((a) => {
+          const c = h('article', 'wcard');
+          const ic = h('img'); ic.src = 'img/affix_' + a.id + '_ai.png'; ic.alt = ''; ic.width = 32; ic.height = 32; ic.style.imageRendering = 'pixelated';
+          c.appendChild(h('header', null, [ic, h('h3', null, a.name), pill('+' + fmt(Math.round(a.xp_bonus * 100)) + '% XP · +' + fmt(Math.round(a.coin_bonus * 100)) + '% moedas')]));
+          c.appendChild(h('p', 'desc', a.desc));
+          if (a.from_level) c.appendChild(h('p', 'en', 'A partir do nível ' + a.from_level + '.'));
+          ag.appendChild(c);
+        });
+        wrap.appendChild(ag);
+      }
       wrap.appendChild(h('h2', 'sub', 'Poderes de arma'));
       const pg = h('div', 'wgrid');
       WIKI.powers.forEach((p) => {
