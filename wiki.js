@@ -176,7 +176,7 @@
       // prompt 497: one piece of gear a kill: its weapon or armour of its level's material
       const g = WIKI.gear || {};
       const mats = Object.keys(g.materials || {}).map((k) => 'nv ' + k + '+: ' + Object.keys(g.materials[k]).join(', ')).join(' · ');
-      info.appendChild(row('Equipamento', pct(e.gear_chance) + ' por morte (até ' + pct(g.chance_99 || 0) + ' com Sorte 99): ' +
+      info.appendChild(row('Equipamento', pct(e.gear_chance) + ' por morte (até ' + pct(e.gear_chance_99 || 0) + ' com Sorte 99): ' +
         (e.weapon_id ? 'a sua arma ou ' : '') + 'uma peça de armadura · ' + mats));
     }
     if (full) {
