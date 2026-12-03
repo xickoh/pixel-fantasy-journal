@@ -511,4 +511,5 @@ window.SHOTS = [
  {f:"carta_weir_926",ext:"gif",t:"The Weir",d:"In a flooded river, stakes across the current lead the fish into the basket (prompt 926)."},
  {f:"pontos_quentes_927",ext:"gif",t:"Hot spots",d:"A patch of water with fish circling: the aim turns golden over a hot spot; cast where it will be (prompt 927)."},
  {f:"lancamento_perfeito_927",ext:"gif",t:"Perfect cast",d:"A free card choice and the hot spot's school circling the bobber, a golden fish in the middle (prompt 927)."},
+ {f:"nomes_m5x7",t:"Nomes em m5x7",d:"Antes (Silkscreen) e depois: os nomes sobre as cabeças, o dano e o resto do texto do mundo na m5x7 a 16."}
 ];
